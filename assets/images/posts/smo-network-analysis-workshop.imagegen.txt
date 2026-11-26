@@ -1,0 +1,16 @@
+Asset: smo-network-analysis-workshop.jpg
+Generated: 2026-11-26
+Mode: built-in image_gen tool
+Web export: JPEG, quality 88, original dimensions preserved.
+Purpose: header and teaser for the SMO Methods Workshop: Network Analysis announcement.
+The illustration is conceptual and does not depict empirical research data.
+
+Final generation prompt:
+Use case: stylized-concept
+Asset type: wide editorial illustration for the Social Media Observatory's news post announcing a research methods workshop on network analysis; used as both a website header and a small teaser image.
+Primary request: a beautifully composed, sophisticated illustration of social network analysis: several organic clusters of circular nodes connected by fine lines, with a few clear bridging connections between communities. A visual metaphor for researching communication and social cohesion, not an actual empirical chart.
+Style/medium: contemporary scientific editorial illustration, restrained layered paper and fine ink aesthetic, subtle tactile texture, precise and calm, suitable for an academic research institute.
+Composition/framing: wide landscape, approximately 2:1. The main network sits comfortably within the central area with generous margins and a clear silhouette that works at thumbnail size. Varied node sizes and well-spaced edges; visually coherent rather than a dense hairball. Subtle depth, clean separation.
+Color palette: muted teal and blue, dark slate, with a few warm coral accent nodes on an off-white background, complementing the website's teal accents.
+Text: no text.
+Constraints: no letters, no numbers, no logos, no watermark, no people, no device mockups, no glowing sci-fi aesthetic, no decorative arrows.
